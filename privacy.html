@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocigo – Politique de confidentialité / Privacy policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #0f172a; }
+  h1 { font-size: 26px; } h2 { font-size: 19px; margin-top: 32px; } .muted { color: #64748b; }
+</style>
+</head>
+<body>
+<h1>Vocigo – Politique de confidentialité</h1>
+<p class="muted">Dernière mise à jour : 19 décembre 2026</p>
+
+<h2>En bref</h2>
+<p>Vocigo n'a pas de serveur, ne crée pas de compte, n'enregistre pas votre voix et ne collecte aucune donnée personnelle.</p>
+
+<h2>Reconnaissance vocale</h2>
+<p>Lorsque vous lancez la dictée, Vocigo utilise le service de reconnaissance vocale intégré à votre navigateur (Web Speech API). Dans Google Chrome, l'audio est transmis par le navigateur au service de reconnaissance vocale de Google pour être converti en texte, conformément aux règles de confidentialité de Google. Vocigo ne reçoit, ne stocke et ne transmet jamais cet audio lui-même. Le micro n'est utilisé que pendant la dictée, pendant le test du micro dans les réglages, ou si vous activez l'option « OK Vocigo » décrite ci-dessous.</p>
+<p><strong>Mode Précision (facultatif).</strong> Si vous l'activez dans les réglages, la reconnaissance se fait entièrement sur votre ordinateur : l'audio ne le quitte pas. Les fichiers du moteur (environ 500 Mo) sont téléchargés une seule fois depuis Hugging Face (huggingface.co), qui voit alors votre adresse IP comme pour tout téléchargement, mais ne reçoit ni votre voix ni votre texte. Vous pouvez supprimer ces fichiers dans les réglages. Si ce mode tombe en panne, Vocigo arrête la dictée et vous prévient ; à partir de la dictée suivante, il utilise la reconnaissance du navigateur décrite ci-dessus. Il ne couvre que 25 langues européennes : dans les autres, c'est la reconnaissance du navigateur qui est utilisée.</p>
+<p><strong>« OK Vocigo » (future fonction Pro, pas encore disponible ; facultative, désactivée au départ).</strong> Si vous activez cette option, qui demande le mode Précision, le micro reste ouvert tant que votre navigateur est lancé, afin de reconnaître cette phrase. L'écoute se fait entièrement sur votre ordinateur : rien n'est enregistré ni envoyé, et le son est effacé au fur et à mesure. L'icône de Vocigo affiche « OK » pendant cette attente.</p>
+
+<h2>Texte dicté</h2>
+<p>Le texte reconnu est inséré uniquement dans le champ de texte où se trouve votre curseur. Si aucun champ n'est sélectionné, il s'affiche quelques instants avec un bouton pour le copier, puis disparaît. Vocigo ne l'enregistre pas et ne l'envoie nulle part.</p>
+
+<h2>Données stockées</h2>
+<p>Vocigo enregistre uniquement vos réglages (langue de dictée, options de mise en forme) dans le stockage de votre navigateur, synchronisé avec votre compte navigateur si vous avez activé la synchronisation. Le choix du micro, le réglage de la détection de voix, les fichiers du mode Précision, votre vocabulaire personnel, vos textes types et vos commandes (futures fonctions Pro) restent sur votre ordinateur. Le test du micro n'enregistre aucun son.</p>
+
+<h2>Autorisations</h2>
+<p>L'accès aux pages web sert uniquement à écrire le texte dicté dans le champ actif et à encadrer ce champ avec les mots en direct. Pour placer les majuscules et les espaces, Vocigo regarde les quelques caractères situés juste avant le curseur dans ce champ (200 au plus), sur votre ordinateur seulement : ils ne sont ni enregistrés ni envoyés. Dans Google Docs, où ce texte ne peut pas être lu, Vocigo retient à la place les derniers caractères écrits ou dictés pendant la dictée (400 au plus), dans la mémoire de l'onglet seulement ; ce que vous tapez en dehors de la dictée n'est jamais retenu, seulement le genre de la dernière touche (lettre, espace, fin de phrase ou retour à la ligne), pour l'espace et la majuscule de la phrase suivante. Vocigo n'utilise pas le reste de la page.</p>
+<p>L'utilisation des informations par Vocigo respecte le règlement du Chrome Web Store sur les données utilisateur, y compris les exigences d'utilisation limitée (« Limited Use »).</p>
+
+<h2>Contact</h2>
+<p>Pour toute question : <a href="mailto:hello@pixelia.ch">hello@pixelia.ch</a></p>
+
+<hr style="margin:40px 0">
+
+<h1>Vocigo – Privacy policy</h1>
+<p class="muted">Last updated: December 19, 2026</p>
+<p>Vocigo has no server, no accounts, does not record your voice and collects no personal data.</p>
+<p><strong>Speech recognition.</strong> When you start dictation, Vocigo uses your browser's built-in speech recognition (Web Speech API). In Google Chrome, the browser sends the audio to Google's speech recognition service to convert it into text, under Google's privacy policy. Vocigo itself never receives, stores or transmits that audio. The microphone is only used while you dictate, while the microphone test in the settings is on, or if you turn on the “OK Vocigo” option described below.</p>
+<p><strong>Precision mode (optional).</strong> If you turn it on in the settings, recognition runs entirely on your computer: the audio never leaves it. The engine files (about 500 MB) are downloaded once from Hugging Face (huggingface.co), which then sees your IP address as with any download but receives neither your voice nor your text. You can delete these files in the settings. If this mode stops working, Vocigo ends the dictation and tells you; from the next dictation on, it uses the browser's recognition described above. It only covers 25 European languages: in the others, the browser's recognition is used.</p>
+<p><strong>“OK Vocigo” (future Pro feature, not available yet; optional, off by default).</strong> If you turn on this option, which needs Precision mode, the microphone stays open while your browser is running so that this phrase can be recognized. This happens entirely on your computer: nothing is recorded or sent, and the sound is discarded as it goes. The Vocigo icon shows “OK” while it waits.</p>
+<p><strong>Dictated text.</strong> Recognized text is only inserted into the text field where your cursor is. If no field is selected, it is shown for a few moments with a button to copy it, then disappears. Vocigo does not store it or send it anywhere.</p>
+<p><strong>Stored data.</strong> Vocigo only stores your settings (dictation language, formatting options) in your browser's storage, synced with your browser account if sync is on. The chosen microphone, the voice detection setting, the Precision mode files, your personal vocabulary, your ready-made texts and your own commands (future Pro features) stay on your computer. The microphone test records no sound.</p>
+<p><strong>Permissions.</strong> Access to web pages is only used to write dictated text into the active field and to frame that field with the live words. To place capitals and spaces, Vocigo looks at the few characters just before the cursor in that field (200 at most), on your computer only: they are neither stored nor sent. In Google Docs, where this text cannot be read, Vocigo instead remembers the last characters typed or dictated during dictation (400 at most), in the tab's memory only; what you type outside dictation is never remembered, only the kind of the last key (letter, space, end of sentence or new line), for the space and capital of the next sentence. Vocigo does not use the rest of the page.</p>
+<p>Vocigo's use of information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+<p><strong>Contact:</strong> <a href="mailto:hello@pixelia.ch">hello@pixelia.ch</a></p>
+</body>
+</html>
