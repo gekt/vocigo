@@ -27,7 +27,7 @@
 | scratch that | deletes the last phrase |
 | delete last word | deletes the last word |
 | delete everything | deletes all this dictation wrote in the field |
-| stop dictation / stop Vocigo | stops listening |
+| stop dictation (on its own, or after "period") / stop Vocigo | stops listening |
 
 These are the English commands. For the other languages, choose your dictation language, then look at **Settings → Text → Voice commands**.
 
@@ -40,13 +40,14 @@ Right-click the Vocigo icon, then **Settings**.
 - **Microphone button next to the field**: Dictation tab, tick **Show a microphone button next to the field I click in**.
 - **Choose the microphone, adjust voice detection**: Microphone tab.
 - **Interface language**: Dictation tab.
+- **Second language**: Dictation tab. A button then appears in the dictation bar to switch between the two languages.
 - **Precision mode**: Dictation tab, **Download and turn on**. Vocigo first checks that your computer can run it. The files can be deleted in the same place.
 
 ## Something is wrong
 
 **The microphone is blocked.** Right-click the Vocigo icon, then **Microphone setup**. If Chrome refuses, click the icon on the left of the address bar, allow the microphone, and try again.
 
-**Nothing is written.** Click in the text field first. If it still fails, reload the page. Vocigo cannot write in `chrome://` pages or in the Chrome Web Store.
+**Nothing is written.** Click in the text field first. If it still fails, reload the page. No extension can write in the address bar, on the New Tab page, in `chrome://` pages or in the Chrome Web Store. On Windows, `Windows + H` dictates into the address bar.
 
 **The shortcut does nothing.** Another extension may already use it. Choose another one with **Change the shortcut**.
 
