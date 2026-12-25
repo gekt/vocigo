@@ -6,7 +6,7 @@
 
 [Français](README.fr.md) · [Help](HELP.md) · [What's new](CHANGELOG.md) · [Privacy](https://gekt.github.io/vocigo/privacy.html)
 
-> Coming soon to the Chrome Web Store. The link will be here.
+**[Install Vocigo from the Chrome Web Store](https://chromewebstore.google.com/detail/akpajoenoenhnffanmgdmifejlbibdno)**
 
 ![Vocigo writing an email by voice](images/screenshot-en-1.png)
 
