@@ -19,8 +19,8 @@
 - **Correction à la voix** : dites « efface ça » pour supprimer la dernière phrase, « efface le dernier mot » ou « efface tout ».
 - **Vous voyez où ça écrit** : un cadre entoure le champ et vos mots s'affichent en direct.
 - **L'écoute continue** après un silence.
-- **Plus de 40 langues de dictée**, interface en 6 langues.
-- **Mode Précision (facultatif)** : la voix est reconnue sur votre ordinateur, avec ponctuation automatique. Un téléchargement de 497 Mo, carte graphique nécessaire, 25 langues européennes.
+- **28 langues de dictée**, interface en 6 langues.
+- **Mode Précision (facultatif)** : la voix est reconnue sur votre ordinateur, avec ponctuation automatique. Un téléchargement de 497 Mo, carte graphique nécessaire, 17 langues européennes.
 
 ![La ponctuation à la voix](images/screenshot-fr-2.png)
 

@@ -19,8 +19,8 @@
 - **Fix by voice**: say "scratch that" to delete the last phrase, "delete last word" or "delete everything".
 - **You see where it types**: a frame surrounds the field and your words appear live.
 - **Keeps listening** after a pause.
-- **40+ dictation languages**, interface in 6 languages.
-- **Precision mode (optional)**: speech is recognized on your own computer, with automatic punctuation. One 497 MB download, graphics card required, 25 European languages.
+- **28 dictation languages**, interface in 6 languages.
+- **Precision mode (optional)**: speech is recognized on your own computer, with automatic punctuation. One 497 MB download, graphics card required, 17 European languages.
 
 ![Punctuation by voice](images/screenshot-en-2.png)
 
